@@ -3,7 +3,9 @@
 
 A single-file, standalone infographic dashboard that traces the structural causes of Australia's sustained housing price growth since 1999. Built for general audiences: factual, neutral, and evidential.
 
-**[View the dashboard →](housing-dashboard.html)**
+**[View the live dashboard →](https://housing-affordability-data.netlify.app/)**
+
+Or open locally: **[index.html](index.html)**
 
 ---
 
@@ -30,7 +32,7 @@ Plus a scrolling headline ticker and a vacant dwellings panel with AHURI classif
 
 | File | Purpose |
 |---|---|
-| `housing-dashboard.html` | The dashboard — open this in a browser |
+| `index.html` | The dashboard — open this in a browser |
 | `housing-data.js` | All data arrays and editable content (edit this to update figures) |
 | `update_data.py` | Python script to fetch latest ABS and RBA data automatically |
 | `housing-crisis-dashboard-requirements-brief.md` | Original requirements and data source reference |
@@ -97,7 +99,7 @@ All charts cite their source inline. Three tiers are used:
 No build step, no server required. Just open the HTML file:
 
 ```bash
-open housing-dashboard.html
+open index.html
 ```
 
 Or drag it into any browser. `housing-data.js` must be in the same folder as the HTML file.
